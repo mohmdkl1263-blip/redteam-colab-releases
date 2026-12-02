@@ -1,0 +1,9 @@
+# Optional server override for RedTeamCoLab-Locked.exe
+# Place this file next to the EXE and edit one of the forms below.
+
+# Simple form: relay host and port. The content hub uses the same host on 50501.
+# 192.168.1.10:50500
+
+# Explicit form:
+# relay=192.168.1.10:50500
+# hub=http://192.168.1.10:50501
